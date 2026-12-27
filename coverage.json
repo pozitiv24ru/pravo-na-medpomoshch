@@ -1,0 +1,50 @@
+{
+  "version": "0.1",
+  "stage": "planning",
+  "scope": "worldwide",
+  "primary_language": "ru",
+  "verified_routes": 0,
+  "plans": [
+    {
+      "id": "regional-pilot",
+      "regions": [
+        "RU-SVE"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "initial-countries",
+      "countries": [
+        "RU",
+        "KZ",
+        "BY"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "regional-expansion",
+      "countries": [
+        "KG",
+        "UZ",
+        "TJ",
+        "AM",
+        "AZ",
+        "MD",
+        "TM"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "travel-pilot",
+      "countries": [
+        "TR"
+      ],
+      "languages": [
+        "ru",
+        "tr",
+        "en"
+      ],
+      "status": "planned"
+    }
+  ]
+}
