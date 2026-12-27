@@ -1,5 +1,5 @@
 {
-  "version": "0.1",
+  "version": "0.2",
   "stage": "planning",
   "scope": "worldwide",
   "primary_language": "ru",
@@ -10,7 +10,8 @@
       "regions": [
         "RU-SVE"
       ],
-      "status": "planned"
+      "status": "planned",
+      "track": "cis"
     },
     {
       "id": "initial-countries",
@@ -19,6 +20,14 @@
         "KZ",
         "BY"
       ],
+      "status": "planned",
+      "track": "cis"
+    },
+    {
+      "id": "global-south",
+      "track": "global-south",
+      "countries": [],
+      "country_selection": "pending",
       "status": "planned"
     },
     {
@@ -46,5 +55,12 @@
       ],
       "status": "planned"
     }
-  ]
+  ],
+  "parallel_launch": {
+    "tracks": [
+      "cis",
+      "global-south"
+    ],
+    "country_research": "deferred"
+  }
 }
